@@ -41,9 +41,9 @@ python3 ../app.py
 
 All release files are located in this directory:
 
-- **Standalone Binary**: `id-card-printer` (Linux 64-bit ELF, ~37 MB)
-- **Release Tarball**: `id-card-printer-v1.0.0-linux-x86_64.tar.gz` (~12 MB)
-- **Python ZipApp**: `id-card-printer.pyz` (~32 KB)
+- **Standalone Binary**: `id-card-printer` (Linux 64-bit ELF)
+- **Release Tarball**: `id-card-printer-v1.0.0-linux-x86_64.tar.gz`
+- **Python ZipApp**: `id-card-printer.pyz`
 - **Checksums**: `SHA256SUMS.txt`
 
 See [GITHUB_RELEASE.md](./GITHUB_RELEASE.md) for the complete GitHub release notes.

@@ -31,12 +31,12 @@ A lightweight, modern Android application and embeddable SDK for scanning, persp
 
 ## 📦 Downloads & Checksums
 
-| Asset | Size | Description |
-| :--- | :--- | :--- |
-| `app-debug.apk` | 7.5 MB | Standalone runnable Android application (API 24+) |
-| `idcard-core-release.aar` | 26 KB | Embeddable headless image engine library |
-| `idcard-ui-release.aar` | 113 KB | Embeddable crop editor and camera UI library |
-| `SHA256SUMS.txt` | 258 B | SHA-256 verification checksums |
+| Asset | Description |
+| :--- | :--- |
+| `app-debug.apk` | Standalone runnable Android application (API 24+) |
+| `idcard-core-release.aar` | Embeddable headless image engine library |
+| `idcard-ui-release.aar` | Embeddable crop editor and camera UI library |
+| `SHA256SUMS.txt` | SHA-256 verification checksums |
 
 ### SHA-256 Checksums
 ```
