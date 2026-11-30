@@ -24,12 +24,12 @@ A lightweight, standalone desktop GUI application designed to crop, correct ligh
 
 ## 📦 Release Assets & Downloads
 
-| Asset | Type | Size | Description |
-| :--- | :---: | :---: | :--- |
-| [`id-card-printer`](./id-card-printer) | Linux ELF Binary | ~37 MB | **Recommended for Linux**. Standalone executable with bundled runtime and dependencies. |
-| [`id-card-printer-v1.0.0-linux-x86_64.tar.gz`](./id-card-printer-v1.0.0-linux-x86_64.tar.gz) | Archive | ~12 MB | Tarball containing the standalone binary and user documentation. |
-| [`id-card-printer.pyz`](./id-card-printer.pyz) | Python ZipApp | ~32 KB | Portable single-file Python archive (requires Python 3.8+ with Pillow & NumPy). |
-| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Checksums | 312 B | SHA256 checksums for verifying binary integrity. |
+| Asset | Type | Description |
+| :--- | :---: | :--- |
+| [`id-card-printer`](./id-card-printer) | Linux ELF Binary | **Recommended for Linux**. Standalone executable with bundled runtime and dependencies. |
+| [`id-card-printer-v1.0.0-linux-x86_64.tar.gz`](./id-card-printer-v1.0.0-linux-x86_64.tar.gz) | Archive | Tarball containing the standalone binary and user documentation. |
+| [`id-card-printer.pyz`](./id-card-printer.pyz) | Python ZipApp | Portable single-file Python archive (requires Python 3.8+ with Pillow & NumPy). |
+| [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Checksums | SHA256 checksums for verifying binary integrity. |
 
 ---
 
