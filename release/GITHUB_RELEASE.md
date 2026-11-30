@@ -79,7 +79,7 @@ python3 app.py
 ## 📖 How to Use
 
 1. **Load Card Photos**:
-   - Click **"Browse Image..."** under Front and Back panels (or click **"Quick-Load Sample Aadhaar"** to test).
+   - Click **"Browse Image..."** under Front and Back panels to load your card photos.
    - Use **"Rotate 90°"** if the photo was taken vertically.
 2. **Adjust Crop & Straighten**:
    - Drag the 4 red corner handles (`TL`, `TR`, `BR`, `BL`) to align with the outer cutting frame of each card.

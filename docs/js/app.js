@@ -44,7 +44,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const lblContrast = document.getElementById('lblContrast');
     const chkCleanOutput = document.getElementById('chkCleanOutput');
 
-    const btnLoadSamples = document.getElementById('btnLoadSamples');
     const btnSwapSides = document.getElementById('btnSwapSides');
     const btnClearAll = document.getElementById('btnClearAll');
 
@@ -308,31 +307,6 @@ document.addEventListener('DOMContentLoaded', () => {
         clearSlot('front');
         clearSlot('back');
         statusMsg.textContent = 'Cleared. Ready for new cards.';
-    });
-
-    // ----------------------------------------------------
-    // Load Sample Cards
-    // ----------------------------------------------------
-    btnLoadSamples.addEventListener('click', () => {
-        statusMsg.textContent = 'Loading sample cards...';
-        const loadImg = (url) => new Promise((resolve, reject) => {
-            const img = new Image();
-            img.onload = () => resolve(img);
-            img.onerror = reject;
-            img.src = url;
-        });
-
-        Promise.all([
-            loadImg('samples/sample_front.jpg'),
-            loadImg('samples/sample_back.jpg')
-        ]).then(([fImg, bImg]) => {
-            loadSlotImage('front', fImg);
-            loadSlotImage('back', bImg);
-            statusMsg.textContent = 'Sample cards loaded! Click Preview or Print to generate A4.';
-        }).catch(err => {
-            console.error('Failed to load samples:', err);
-            statusMsg.textContent = 'Could not load sample images.';
-        });
     });
 
     // ----------------------------------------------------

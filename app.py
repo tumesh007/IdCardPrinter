@@ -285,7 +285,7 @@ class InteractiveCardCanvas(tk.Frame):
             self.canvas.create_text(
                 self.canvas_w // 2,
                 self.canvas_h // 2,
-                text="Click 'Browse Image...' to load photo\n(or click 'Quick-Load Sample Aadhaar')",
+                text="Click 'Browse Image...' to load photo",
                 fill="#888888",
                 justify=tk.CENTER,
                 font=("Helvetica", 11)
@@ -475,9 +475,6 @@ class IDCardPrinterApp(tk.Tk):
         self.btn_swap = ttk.Button(top_frame, text="⇄ Swap Sides", command=self.swap_sides)
         self.btn_swap.pack(side=tk.RIGHT, padx=4)
 
-        self.btn_sample = ttk.Button(top_frame, text="Quick-Load Sample Aadhaar", command=self.load_samples)
-        self.btn_sample.pack(side=tk.RIGHT, padx=4)
-
         # 2. Main Editors (Side by Side)
         cards_frame = ttk.Frame(self, padding=(10, 0, 10, 5))
         cards_frame.pack(fill=tk.BOTH, expand=True)
@@ -617,23 +614,6 @@ class IDCardPrinterApp(tk.Tk):
 
         thread = threading.Thread(target=thread_target, daemon=True)
         thread.start()
-
-    def load_samples(self):
-        base_dir = os.path.dirname(os.path.abspath(__file__))
-        f_sample = os.path.join(base_dir, "samples", "sample_front.jpg")
-        b_sample = os.path.join(base_dir, "samples", "sample_back.jpg")
-
-        # Fallback to brain artifacts if samples not found in app dir
-        if not os.path.exists(f_sample):
-            f_sample = "/home/pnb/.gemini/antigravity/brain/4efdc986-2ea0-4900-ad68-060ee5bf5343/.user_uploaded/media_1789455411590.jpg"
-        if not os.path.exists(b_sample):
-            b_sample = "/home/pnb/.gemini/antigravity/brain/4efdc986-2ea0-4900-ad68-060ee5bf5343/.user_uploaded/media_1789455411581.jpg"
-
-        if os.path.exists(f_sample):
-            self.front_editor.load_image(f_sample)
-        if os.path.exists(b_sample):
-            self.back_editor.load_image(b_sample)
-        self.status_bar.config(text="Sample images loaded. Drag red corner handles to adjust crop if needed.", foreground="#1565c0")
 
     def swap_sides(self):
         f = self.front_editor
